@@ -1,6 +1,8 @@
 # Hybrid RAG Pipeline for Data Engineering Knowledge Base
 
 An end-to-end Hybrid Retrieval-Augmented Generation (RAG) pipeline that combines semantic vector search and BM25 keyword search to answer data engineering questions using grounded context from custom knowledge documents.
+<img width="1313" height="643" alt="image" src="https://github.com/user-attachments/assets/e96b5986-1aa7-472a-8369-16c66d337009" />
+
 
 ---
 
